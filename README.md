@@ -119,14 +119,4 @@
    4. Push to the branch (`git push origin feature/YourFeature`).
    5. Open a pull request.
 
-   ## License
 
-   Distributed under the MIT License. See `LICENSE.txt` for more information.
-
-   ## Contact
-
-   - Shubham Prajapati - [shubhamprajapati7748@gmail.com](mailto:shubhamprajapati7748@gmail.com)
-
-   ## Acknowledgements
-
-   - **Google Gemini** for providing LLM to process the user requests and generate the response in this project.
